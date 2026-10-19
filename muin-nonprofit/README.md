@@ -26,13 +26,13 @@ Nine skills, all backed by Muin's `nonprofit_*` MCP tools:
 | `campaign-thermometer` | Per-campaign goal-vs-raised brief + a nudge plan. | `nonprofit_fundraising_dashboard` |
 | `fund-compliance` | Restricted-fund balances vs. spend policy; flags overspend and over-policy spending. | `nonprofit_get_fund_balances` |
 | `donor-lapse-watch` | Surfaces at-risk / lapsing donors and drafts re-engagement outreach. | `nonprofit_donor_summary` |
-| `grant-match` | Grant pipeline status and age triage. | `nonprofit_list_grants` |
+| `grant-match` | Finds grants that fit, saves the ones you pick **after you approve**, and triages the pipeline. | `grants_search_grant_opportunities` · `nonprofit_track_grant` · `nonprofit_list_grants` |
 | `990-prep` | IRS Form 990 / 990-PF readiness snapshot and accountant hand-off (US orgs). | `nonprofit_990_summary` |
 | `donation-receipt` | Drafts a warm, tax-compliant acknowledgment; can record a contribution **after you approve**. | `nonprofit_draft_donation_receipt` · `nonprofit_record_contribution` |
 
 ### Tool annotations
 
-Each of the nine tools above is declared to Claude with MCP `annotations` -
+Each of the eleven tools below is declared to Claude with MCP `annotations` -
 a human-readable `title`, a `readOnlyHint`, and a `destructiveHint` - so Claude
 can tell you what it is about to do before it does it.
 
@@ -45,12 +45,14 @@ can tell you what it is about to do before it does it.
 | `nonprofit_get_fund_balances` | Get Fund Balances | true | false |
 | `nonprofit_list_contributions` | List Contributions | true | false |
 | `nonprofit_list_grants` | List Grants | true | false |
+| **`nonprofit_import_contributions`** | Import Contributions | **false** | false |
 | **`nonprofit_record_contribution`** | Record Contribution | **false** | false |
+| **`nonprofit_track_grant`** | Track Grant | **false** | false |
 | `nonprofit_upcoming_events` | List Upcoming Events | true | false |
 
-These nine are the non-profit slice. The same Muin MCP server also exposes
-document, finance, HR, vendor and workflow tools; the full 27-tool inventory
-with its annotations is in the [marketplace README](../README.md#tool-inventory).
+These eleven are the non-profit slice. The same Muin MCP server also exposes
+grant discovery (`grants_*`), document, finance, vendor, HR, workflow and agent
+tools; the full tool inventory with its annotations is in the [marketplace README](../README.md#tool-inventory).
 
 ### The approval model (read this)
 

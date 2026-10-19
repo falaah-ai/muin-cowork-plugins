@@ -6,8 +6,8 @@
     "email": "developer@falaah.ai"
   },
   "metadata": {
-    "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins — connect Claude to your non-profit's system of record (funds, donors, grants, 990, contributions).",
-    "version": "0.2.0"
+    "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, plus Muin Grant Finder, a focused listing for grants.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -16,7 +16,36 @@
       "description": "Run your non-profit's back office from Claude: fundraising, fund balances, donor stewardship, grants, IRS Form 990 readiness, and approval-gated donation recording — backed by Muin's system of record.",
       "version": "0.2.0",
       "category": "nonprofit",
-      "tags": ["nonprofit", "fundraising", "fund-accounting", "990", "donors", "grants", "donations"],
+      "tags": [
+        "nonprofit",
+        "fundraising",
+        "fund-accounting",
+        "990",
+        "donors",
+        "grants",
+        "donations"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-grants",
+      "source": "./muin-grants",
+      "description": "Grants that fit your nonprofit, found from your EIN. Keep the ones you want in a grant pipeline; saving always waits for your approval in Muin.",
+      "version": "0.1.0",
+      "category": "nonprofit",
+      "tags": [
+        "grants",
+        "grant-finder",
+        "nonprofit",
+        "funding",
+        "foundations",
+        "990"
+      ],
       "author": {
         "name": "Falaah AI",
         "email": "developer@falaah.ai",

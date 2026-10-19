@@ -22,13 +22,40 @@ time someone uses the plugin.
      missing, expired, or revoked, so mint a fresh key on the same page.
 2. **Report what you can see.** Confirm the org is connected and summarize the
    live numbers (total raised, donor count, active campaigns) as proof.
+   **A brand-new org (no gifts, no funds) starts with grants instead**, because
+   they work from public records with nothing set up:
+   1. Call `grants_suggest_org_profile`. It reads the EIN Muin has on file and
+      drafts the profile from the public record.
+   2. If it reports no EIN on file, ask for the organization's EIN (US) and say
+      Muin checks it against IRS records when they add it during setup in Muin;
+      grant matching uses it from then on. Meanwhile use it directly below.
+   3. Call `grants_lookup_org_filings` with the EIN and report their own latest
+      990 numbers (revenue, expenses, year) as proof Muin knows them.
+   4. Call `grants_lookup_peer_benchmark` with the EIN and give one line on how
+      they compare.
+   5. Call `grants_search_grant_opportunities` and show the top 5 that fit.
+   6. Offer to save the ones they like with `nonprofit_track_grant`, and to bring
+      their past gifts in with `nonprofit_import_contributions` from a
+      spreadsheet they share. Both wait for their approval in Muin.
+   Then continue with step 3.
 3. **Capture org context.** Ask for and note: organization type (e.g. masjid,
    foundation, food bank), fiscal year start month, and whether they manage
    restricted/endowment funds. Use `nonprofit_get_fund_balances` to show the
    funds Muin already knows about so they don't re-type them.
-4. **Check the country gate for 990.** If the org is US-based, mention that
+4. **Guide a new org through setup.** When a tool's answer is empty, Muin adds a
+   `setup_hint` field to it, for example *"No contributions are recorded in Muin
+   yet. Record or import gifts in Muin under Muin for Non-Profits > Giving >
+   Contributions."* Read it out in plain words and offer to walk them through
+   that one step, then call the same tool again to confirm it now has data.
+   Suggested order for a brand-new org: funds (`nonprofit_get_fund_balances`),
+   then donors (`nonprofit_donor_summary`), then gifts
+   (`nonprofit_list_contributions`), then events (`nonprofit_upcoming_events`).
+   Use the menu path from `setup_hint` exactly as given; never invent one. A hint
+   that starts "Nothing matched the filters" means data may exist but the request
+   was narrowed, so widen the request before suggesting setup.
+5. **Check the country gate for 990.** If the org is US-based, mention that
    `990-prep` is available; if not, say the 990 readiness check won't apply.
-5. **Set a cadence.** Propose a weekly `nonprofit-pulse` brief (e.g. Monday
+6. **Set a cadence.** Propose a weekly `nonprofit-pulse` brief (e.g. Monday
    morning) and confirm the day that suits them.
 
 ## Gotchas
@@ -38,9 +65,9 @@ time someone uses the plugin.
   other skill runs either way. On an API key it is decided by the key's scope,
   so recording gifts needs a read+write key. Don't push write access on an org
   that only wants visibility.
-- **Empty org is normal.** A brand-new Muin tenant may return zero campaigns or
-  funds — that's a clean state, not an error. Frame it as "nothing recorded
-  yet" and offer to walk them through their first campaign or fund in Muin.
+- **Empty org is normal.** A brand-new Muin tenant returns zero campaigns,
+  funds or gifts. That is a clean state, not an error: say "nothing recorded
+  yet" and follow the tool's `setup_hint` (step 4) for the next step in Muin.
 - **No secrets in chat.** On OAuth there is no secret to hand over at all: the
   browser approval *is* the connection, so never ask for one. If they connected
   with an API key instead, never ask them to paste it into the conversation

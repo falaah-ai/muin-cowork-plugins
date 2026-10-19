@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-grants",
+  "displayName": "Muin Grant Finder",
+  "version": "0.1.0",
+  "description": "Grants that fit your nonprofit, found from your EIN. Keep the ones you want in a grant pipeline, with nothing to set up first. Saving a grant always waits for your approval in Muin.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "grants",
+    "grant-finder",
+    "nonprofit",
+    "funding",
+    "foundations",
+    "form-990",
+    "fundraising",
+    "mosque",
+    "masjid",
+    "charity"
+  ]
+}

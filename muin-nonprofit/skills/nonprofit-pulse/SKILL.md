@@ -16,8 +16,9 @@ busy executive director what's going well and what needs attention this week.
    endowment balances, with overspend and spend-policy flags.
 3. `nonprofit_donor_summary` (no `donor_person_id`) — donor count and the
    at-risk/lapsing list.
-4. `nonprofit_list_grants` — the grant-proposal pipeline. It returns `id`,
-   `name`, `status` and `created_at`, and nothing else.
+4. `nonprofit_list_grants` — the grant pipeline: the count at each stage, the
+   amount still in flight, and the newest grants (`id`, `name`, `status`, the
+   amounts requested and awarded, `created_at`).
 
 Optionally `nonprofit_upcoming_events` for verified public events/services.
 
@@ -34,10 +35,10 @@ Optionally `nonprofit_upcoming_events` for verified public events/services.
 
 ## Gotchas
 
-- **Never print a date beside a grant.** `nonprofit_list_grants` returns `id`,
-  `name`, `status` and `created_at`, and nothing else: no deadline, no reporting
-  date, no award date. Any date you put next to a grant would be invented, and an
-  executive director would act on it. Flag a proposal by its STATUS and its AGE
+- **Never print a date beside a grant.** `nonprofit_list_grants` returns no
+  date except `created_at`: no deadline, no reporting date, no award date. Any
+  date you put next to a grant would be invented, and an executive director would
+  act on it. Flag a grant by its STATUS and its AGE
   instead, and say plainly that Muin does not track grant dates here.
 - **Empty sections are fine.** No grants or no at-risk donors → say "none this
   week", don't omit the section silently.
