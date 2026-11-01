@@ -41,7 +41,14 @@ Any non-profit operations question where the right Muin capability isn't obvious
 | Form 990 / 990-PF readiness (US) | `990-prep` |
 | Draft a receipt / log a gift | `donation-receipt` |
 | A specific list of donations with filters | `nonprofit_list_contributions` tool directly |
+| Importing a batch of gifts | `nonprofit_import_contributions` tool directly (waits for approval in Muin); giving-only users have the `muin-giving` plugin (Muin Online Giving) |
+| A captured invoice, receipt, W-9 or insurance certificate | `documents_search`, then `documents_get` tools directly; document-only users have the `muin-documents` plugin (Muin AI Document Capture) |
+| A vendor's compliance status or risk | `vendors_list`, then `vendors_get_risk` tools directly |
 | Verified upcoming public events/services | `nonprofit_upcoming_events` tool directly |
+| Vendor bills due / what we owe a vendor / one bill | `finance_list_bills`, then `finance_get_bill` tools directly |
+| What a purchase on a federal award needs (2 CFR 200) | `finance_grant_procurement_check` tool directly |
+| Paid anything twice / money to get back | `finance_scan_get_summary` tool directly; `finance_scan_run` starts a scan after approval in Muin |
+| Upcoming contract obligations | `contracts_list_obligations` tool directly |
 
 ## Gotchas
 

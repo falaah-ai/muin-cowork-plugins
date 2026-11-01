@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, plus Muin Grant Finder, a focused listing for grants.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
-      "name": "muin-nonprofit",
-      "source": "./muin-nonprofit",
-      "description": "Run your non-profit's back office from Claude: fundraising, fund balances, donor stewardship, grants, IRS Form 990 readiness, and approval-gated donation recording — backed by Muin's system of record.",
-      "version": "0.2.0",
+      "name": "muin",
+      "source": "./muin",
+      "description": "Run your non-profit's back office from Claude: fundraising, fund balances, donor stewardship, grants, IRS Form 990 readiness, and approval-gated donation recording, backed by Muin's system of record.",
+      "version": "0.3.0",
       "category": "nonprofit",
       "tags": [
         "nonprofit",
@@ -35,8 +35,8 @@
     {
       "name": "muin-grants",
       "source": "./muin-grants",
-      "description": "Grants that fit your nonprofit, found from your EIN. Keep the ones you want in a grant pipeline; saving always waits for your approval in Muin.",
-      "version": "0.1.0",
+      "description": "Grants that fit your nonprofit, found from your EIN. Nothing to set up first: search federal, state and foundation programs; find who funds your cause in your area and look up any funder; check whether a program is open; see your Form 990 numbers, track record and peers; pull need statistics for a proposal; and keep the grants you pick in your Muin grant pipeline. Saving a grant always waits for your approval in Muin.",
+      "version": "0.1.2",
       "category": "nonprofit",
       "tags": [
         "grants",

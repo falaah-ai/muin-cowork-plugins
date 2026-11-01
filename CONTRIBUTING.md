@@ -11,7 +11,7 @@ muin.devops/cowork-plugins/
 ├── CONTRIBUTING.md                        # this file
 ├── LICENSE
 ├── README.md
-└── muin-nonprofit/
+└── <plugin>/                               # muin, muin-spend, muin-grants, ...
     ├── .claude-plugin/plugin.json
     ├── .mcp.json
     ├── README.md
@@ -26,9 +26,9 @@ than merged.
 
 | Change | Where it is made |
 |---|---|
-| A skill's instructions (`skills/*/SKILL.md`) | `muin.devops/cowork-plugins/muin-nonprofit/skills/` |
+| A skill's instructions (`skills/*/SKILL.md`) | `muin.devops/cowork-plugins/<plugin>/skills/` |
 | Plugin or marketplace manifest, README, license | `muin.devops/cowork-plugins/` |
-| The MCP endpoint URL, or anything about how the plugin connects | `muin.devops/cowork-plugins/muin-nonprofit/.mcp.json` |
+| The MCP endpoint URL, or anything about how the plugin connects | `muin.devops/cowork-plugins/<plugin>/.mcp.json` |
 | A tool's behavior, name, input schema, or annotations | Muin's backend: `muin.server/src/muin_server/services/mcp/tools/` |
 | Tool permissions and write scoping | `muin.server/src/muin_server/services/chat/tool_permissions.py` |
 

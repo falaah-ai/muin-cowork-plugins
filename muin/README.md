@@ -1,4 +1,4 @@
-# Muin - Non-Profit Back Office (Claude plugin)
+# Muin (Claude plugin)
 
 Connect Claude (Cowork / Claude Code) to your non-profit's **Muin** system of
 record. Claude can read your fundraising progress, fund balances, donor
@@ -75,11 +75,11 @@ tools; the full tool inventory with its annotations is in the [marketplace READM
 ```bash
 # From the Muin marketplace (once published):
 /plugin marketplace add falaah-ai/muin-cowork-plugins
-/plugin install muin-nonprofit@muin-cowork-plugins
+/plugin install muin@muin-cowork-plugins
 
 # Or test locally from a checkout of this repo:
 /plugin marketplace add ./muin.devops/cowork-plugins
-/plugin install muin-nonprofit@muin-cowork-plugins
+/plugin install muin@muin-cowork-plugins
 ```
 
 ### 2. Connect (OAuth - the default)

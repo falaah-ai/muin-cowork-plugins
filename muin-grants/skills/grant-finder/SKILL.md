@@ -3,7 +3,7 @@ name: grant-finder
 description: Find grants that fit a nonprofit, show how it compares with its peers, and save the grants it picks to its Muin grant pipeline. Use when the user asks to find grants or funding, who funds work like theirs, whether they are ready to apply, or to save or track a grant.
 ---
 
-# Grant Finder
+# Grant Management
 
 Find grants that fit this organization, and keep the ones it wants. Lead with what works
 before anything is set up: public records, read by EIN.

@@ -1,13 +1,22 @@
 # Muin Grant Finder (Claude plugin)
 
-Grants that fit your nonprofit, found from your EIN. Keep the ones you want in a grant
-pipeline. It works from public records, so there is nothing to set up first.
+Grants that fit your nonprofit, found from your EIN. It works from public records, so there
+is nothing to set up first. It connects Claude to Grant Management, Muin's grants product.
 
-- **Find:** grants that fit your organization's profile, with the reason each one fits.
-- **Know your numbers:** your latest Form 990 figures, and how you compare with peers.
-- **Save:** keep the grants you pick in your Muin grant pipeline. Saving always waits for
-  your approval in Muin.
-- **Get ready:** see what is still missing before you apply.
+- **Find grants:** federal listings, state grant pages and foundation programs that fit your
+  organization, each with the reason it fits, the deadline and a link to the funder.
+- **Find funders:** who funds a cause in your area, from foundations' IRS grant records.
+- **Look up a funder:** one funder's typical cash grant, recent grantees and whether it
+  accepts applications.
+- **Check a program page:** whether a program is open or closed and its deadline.
+- **Know your numbers:** your Form 990 filings, every year.
+- **See a track record:** an organization's federal awards and government grants.
+- **Compare with peers:** how you compare with similar nonprofits, and who funds them.
+- **Get need statistics:** poverty, food insecurity and rent figures for a need statement.
+- **Draft your profile:** a suggested grant profile from your website and filings; it saves
+  nothing until you accept it.
+- **List, save and get ready:** the grants in your pipeline, saving a new one (always waits
+  for your approval in Muin), and what is still missing before you apply.
 
 A free Muin plan keeps 5 saved grants. Plans: <https://falaah.ai/pricing>.
 
@@ -20,7 +29,7 @@ plus write access if you want to save grants.
 Connector URL: `https://muin-api.falaah.ai/api/v1/mcp/grants`
 
 This listing serves grant tools only. For donors, funds, receipts and Form 990 prep, add
-the full Muin connector (the `muin-nonprofit` plugin). One Muin account and sign-in covers
+the full Muin connector (the `muin` plugin). One Muin account and sign-in covers
 both.
 
 ## Try first
