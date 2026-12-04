@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-grants",
   "displayName": "Muin Grant Finder",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Grants that fit your nonprofit, found from your EIN. Nothing to set up first: search federal, state and foundation programs; find who funds your cause in your area and look up any funder; check whether a program is open; see your Form 990 numbers, track record and peers; pull need statistics for a proposal; and keep the grants you pick in your Muin grant pipeline. Saving a grant always waits for your approval in Muin.",
   "author": {
     "name": "Falaah AI",

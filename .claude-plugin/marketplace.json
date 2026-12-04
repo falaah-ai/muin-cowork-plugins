@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, plus Muin Grant Finder, a focused listing for grants.",
-    "version": "0.3.1"
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -45,6 +45,207 @@
         "funding",
         "foundations",
         "990"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-compliance",
+      "source": "./muin-compliance",
+      "description": "Every filing and renewal deadline, from 3 facts. Federal and state filing dates from your legal form, state and fiscal year end; saving the calendar always waits for your approval in Muin.",
+      "version": "0.1.1",
+      "category": "productivity",
+      "tags": [
+        "compliance",
+        "deadlines",
+        "filing-calendar",
+        "annual-report",
+        "990",
+        "llc"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-forms",
+      "source": "./muin-forms",
+      "description": "Describe the form, get a live link. Claude builds the form, publishes it once you approve it in Muin, and reads the responses back.",
+      "version": "0.1.3",
+      "category": "productivity",
+      "tags": [
+        "forms",
+        "rsvp",
+        "registration",
+        "survey",
+        "sign-up"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-giving",
+      "source": "./muin-giving",
+      "description": "Your gifts, campaign totals and receipts, from one question. Claude reads your gifts and campaign progress and drafts receipt wording; recording or importing gifts waits for your approval in Muin.",
+      "version": "0.2.0",
+      "category": "nonprofit",
+      "tags": [
+        "giving",
+        "donations",
+        "campaigns",
+        "receipts",
+        "nonprofit"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-documents",
+      "source": "./muin-documents",
+      "description": "Ask about any invoice, receipt or W-9 Muin has read. Claude finds your captured documents, reads the fields Muin pulled from each, and checks each vendor's compliance status. Read-only.",
+      "version": "0.2.0",
+      "category": "productivity",
+      "tags": [
+        "documents",
+        "invoices",
+        "receipts",
+        "w-9",
+        "vendor-compliance"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-support",
+      "source": "./muin-support",
+      "description": "Your help desk tickets and answers, from one question. Claude searches your tickets, reads one ticket, shows the help desk dashboard and searches your help articles; a ticket status change waits for your approval in Muin.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "help-desk",
+        "support",
+        "tickets",
+        "knowledge-base",
+        "customer-service"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-education",
+      "source": "./muin-education",
+      "description": "Attendance, enrollment and tuition, ready for analysis. Claude reads your school's attendance by student, class, teacher or day, with the daily records behind it, plus teacher hours, enrollment and tuition. Read-only.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "education",
+        "school",
+        "attendance",
+        "teachers",
+        "analytics"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-events",
+      "source": "./muin-events",
+      "description": "Events, sign-ups, check-ins and totals, ready for analysis. Claude reads your events, registrations, check-in records and each event's attendance, ticket and fundraising totals. Read-only.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "events",
+        "registrations",
+        "check-in",
+        "attendance",
+        "analytics"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-memberships",
+      "source": "./muin-memberships",
+      "description": "Members, renewals and lapsed members, from one question. Claude reads your member roster, renewals due, lapsed members and a summary by status and tier. Read-only.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "memberships",
+        "members",
+        "renewals",
+        "nonprofit",
+        "analytics"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-volunteers",
+      "source": "./muin-volunteers",
+      "description": "Volunteer hours, shifts and compliance, ready for analysis. Claude reads your volunteer roster, hours by shift or day, waiver and background-check status and volunteering analytics. Read-only.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "volunteers",
+        "volunteer hours",
+        "shifts",
+        "compliance",
+        "analytics"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-rentals",
+      "source": "./muin-rentals",
+      "description": "Your bookings, spaces and open dates, from one question. Claude reads your facility bookings by day, how much each space was used, and whether a space is free on a date. Read-only.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": [
+        "rentals",
+        "bookings",
+        "facilities",
+        "utilization",
+        "analytics"
       ],
       "author": {
         "name": "Falaah AI",

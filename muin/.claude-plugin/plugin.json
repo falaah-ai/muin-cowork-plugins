@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin",
   "displayName": "Muin",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Connect Claude to your non-profit's Muin system of record. Read fundraising progress, fund balances, donor stewardship signals, the grant pipeline, and IRS Form 990 readiness; draft donation receipts; and record contributions through an approval gate. Claude conducts the work; Muin keeps the authoritative record.",
   "author": {
     "name": "Falaah AI",

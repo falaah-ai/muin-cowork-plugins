@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-events",
+  "displayName": "Muin Events",
+  "version": "0.1.0",
+  "description": "Events, sign-ups, check-ins and totals, ready for analysis. Claude reads your organization's events, each event's registrations, the check-in records behind them and each event's attendance, ticket and fundraising totals. It only reads.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "events",
+    "registrations",
+    "check-in",
+    "attendance",
+    "tickets",
+    "fundraising",
+    "analytics"
+  ]
+}

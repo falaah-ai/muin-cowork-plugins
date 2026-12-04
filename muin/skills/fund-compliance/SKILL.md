@@ -14,7 +14,8 @@ miss.
 `nonprofit_get_fund_balances` — returns each fund with its
 `restriction_class` (`operating` / `restricted` / `endowment`), `balance`,
 `has_spend_policy`, `overspent`, plus endowment detail (principal, accumulated
-earnings, spending rate) and `balances_by_class` totals.
+earnings, spending rate) and `balances_by_class` totals, one per currency
+(`{class: {currency: amount}}`). Never add amounts in different currencies.
 
 Pass `include_inactive: true` only if the user explicitly wants closed funds.
 

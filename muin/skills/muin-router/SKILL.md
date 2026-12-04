@@ -45,9 +45,14 @@ Any non-profit operations question where the right Muin capability isn't obvious
 | A captured invoice, receipt, W-9 or insurance certificate | `documents_search`, then `documents_get` tools directly; document-only users have the `muin-documents` plugin (Muin AI Document Capture) |
 | A vendor's compliance status or risk | `vendors_list`, then `vendors_get_risk` tools directly |
 | Verified upcoming public events/services | `nonprofit_upcoming_events` tool directly |
-| Vendor bills due / what we owe a vendor / one bill | `finance_list_bills`, then `finance_get_bill` tools directly |
+| Vendor bills due / what we owe a vendor / one bill | `finance_list_bills` tool directly (with `bill_id` for one bill) |
 | What a purchase on a federal award needs (2 CFR 200) | `finance_grant_procurement_check` tool directly |
 | Paid anything twice / money to get back | `finance_scan_get_summary` tool directly; `finance_scan_run` starts a scan after approval in Muin |
+| How overdue our receivables / payables are (aging) | `finance_ar_aging_summary` / `finance_ap_aging_summary` tools directly |
+| Cash flow outlook for the next 30-90 days | `finance_forecast_cashflow` tool directly |
+| A payment received or paid out, by payer, status or amount | `finance_search_payments` tool directly |
+| Budget vs actual, over or under budget | `finance_budget_variance` tool directly |
+| Who is on staff, an employee's title | `hr_search_employees` tool directly |
 | Upcoming contract obligations | `contracts_list_obligations` tool directly |
 
 ## Gotchas

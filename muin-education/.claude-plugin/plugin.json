@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-education",
+  "displayName": "Muin Education",
+  "version": "0.1.0",
+  "description": "Attendance, enrollment and tuition, ready for analysis. Claude reads your school's attendance by student, class, group, level, teacher, day, week or month, with the daily records behind it, plus teacher hours, late clock-ins, enrollment records and tuition balances and payments. It only reads.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "education",
+    "school",
+    "attendance",
+    "students",
+    "teachers",
+    "analytics",
+    "weekend school"
+  ]
+}

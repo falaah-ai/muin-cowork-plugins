@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-support",
+  "displayName": "Muin AI Help Desk",
+  "version": "0.1.1",
+  "description": "Your help desk tickets and answers, from one question. Claude searches your support tickets, opens one ticket, shows the help desk dashboard and searches your help articles; changing a ticket's status waits for your approval in Muin.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "help desk",
+    "support",
+    "tickets",
+    "knowledge base",
+    "customer service",
+    "ai support"
+  ]
+}

@@ -33,7 +33,9 @@ Offer these when the person has not asked for anything specific yet:
    Inbox, and do not call it again to make it run.
 6. **Ready to apply?** For a grant they want to pursue, call
    `grants_check_apply_readiness` and list what is missing.
-7. **Pipeline.** `nonprofit_list_grants` shows the grants they already track, by stage.
+7. **Pipeline.** `nonprofit_list_grants` shows the grants they already track, by stage, each
+   with its funder, application deadline, next report due date and link. Pass
+   `sort="deadline"` for the soonest deadline first.
 
 ## Gotchas
 

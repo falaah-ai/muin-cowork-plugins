@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-memberships",
+  "displayName": "Muin Memberships",
+  "version": "0.1.0",
+  "description": "Members, renewals and lapsed members, from one question. Claude reads your member roster with each member's tier, status and expiry, the renewals coming up, lapsed members and a summary by status and tier. It only reads.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memberships",
+    "members",
+    "renewals",
+    "dues",
+    "nonprofit",
+    "analytics"
+  ]
+}

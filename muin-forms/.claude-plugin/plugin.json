@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-forms",
+  "displayName": "Muin Online Forms",
+  "version": "0.1.3",
+  "description": "Describe the form, get a live link. Claude turns what you need into an online form, publishes it once you approve it in Muin, and reads the responses back to you.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "forms",
+    "online forms",
+    "rsvp",
+    "registration",
+    "survey",
+    "sign-up",
+    "nonprofit",
+    "small business",
+    "events"
+  ]
+}

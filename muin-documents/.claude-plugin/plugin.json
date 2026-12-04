@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "muin-documents",
+  "displayName": "Muin AI Document Capture",
+  "version": "0.2.0",
+  "description": "Ask about any invoice, receipt or W-9 Muin has read. Claude finds your captured documents, reads the fields Muin pulled from each, and checks each vendor's compliance status and risk score. It only reads.",
+  "author": {
+    "name": "Falaah AI",
+    "email": "developer@falaah.ai",
+    "url": "https://falaah.ai"
+  },
+  "homepage": "https://falaah.ai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "documents",
+    "invoices",
+    "receipts",
+    "w-9",
+    "certificate of insurance",
+    "vendors",
+    "document capture"
+  ]
+}

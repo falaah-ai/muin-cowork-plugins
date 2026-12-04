@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "muin-education": {
+      "type": "http",
+      "url": "https://muin-api.falaah.ai/api/v1/mcp/education"
+    }
+  }
+}
