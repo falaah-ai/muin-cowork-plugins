@@ -19,6 +19,7 @@ mission-driven organizations.
 | [`muin-forms`](./muin-forms) | Muin Online Forms. Describe the form, get a live link. |
 | [`muin-giving`](./muin-giving) | Muin Online Giving. Your gifts, campaign totals and receipts, from one question. |
 | [`muin-documents`](./muin-documents) | Muin AI Document Capture. Ask about any invoice, receipt or W-9 Muin has read. |
+| [`muin-spend`](./muin-spend) | Muin Spend. Vendor bills, purchase orders and quotes, the 2 CFR 200 rules for a purchase on a federal award, and the Money Back Scan. |
 
 `muin` connects the full Muin connector. Each of the others connects one product's
 own listing and serves only that product's tools. One Muin sign-in covers all of them.
@@ -265,6 +266,11 @@ cowork-plugins/
 │   ├── .mcp.json               # https://muin-api.falaah.ai/api/v1/mcp/grants
 │   ├── README.md
 │   └── skills/grant-finder/
+├── muin-spend/                 # Muin Spend: bills, orders, quotes, grant procurement
+│   ├── .claude-plugin/plugin.json
+│   ├── .mcp.json               # https://muin-api.falaah.ai/api/v1/mcp
+│   ├── README.md
+│   └── skills/                 # vendor-bills, grant-procurement-check, money-back-scan, purchase-request, invoice-to-hold
 └── muin/                       # Muin: the full connector
     ├── .claude-plugin/plugin.json
     ├── .mcp.json               # https://muin-api.falaah.ai/api/v1/mcp
@@ -290,6 +296,9 @@ source lives and how a change reaches this repo.
 
 - **0.10.1** - Renames the `muin-grants` listing to Muin Grant Finder (0.1.2), with a description covering every tool. It still connects to Grant Management, Muin's grants product. Same URL.
 - **0.9.0** - Renames the full-connector plugin from `muin-nonprofit` to `muin` (Muin); install it with `/plugin install muin@muin-cowork-plugins`. Adds `muin-giving` (Muin Online Giving) on `https://muin-api.falaah.ai/api/v1/mcp/giving` and `muin-documents` (Muin AI Document Capture) on `https://muin-api.falaah.ai/api/v1/mcp/documents`.
+- **0.8.0** - `muin-spend` 0.3.0 adds `purchase-request` (drafts a purchase request with `finance_draft_requisition`; the draft waits for your approval in Muin and you submit it there) and `invoice-to-hold` (where a vendor invoice stands; recording, matching, approving and posting stay in Muin, nothing is paid).
+- **0.7.0** - `muin-spend` 0.2.0 adds `money-back-scan`: start a Money Back Scan (it waits for your approval in Muin) and read its free summary. `muin-nonprofit` 0.2.1: the `muin-router` skill routes vendor bills, grant procurement and money-back questions to the spend tools.
+- **0.6.0** - Adds `muin-spend` (Muin Spend) on the full connector: vendor bills due and one bill's detail, purchase orders and quotes, and `grant-procurement-check`, the 2 CFR 200 band, method, quotes, clauses and bonds for a purchase on a federal award. Reads only. The `muin-router` skill gains its spend rows when `muin-spend` is published.
 - **0.5.1** - Renames the focused listings to the current product names: `muin-grants` is Muin Grant Management, `muin-compliance` is Muin Compliance Tracker, `muin-forms` is Muin Online Forms. Same URLs and tools.
 - **0.5.0** - Adds `muin-forms` (Muin Forms), on its own listing, `https://muin-api.falaah.ai/api/v1/mcp/forms`: build and publish a form from a description, list forms and read their responses.
 - **0.4.0** - Adds `muin-compliance` (Muin Compliance Calendar), on its own listing, `https://muin-api.falaah.ai/api/v1/mcp/compliance`: the year's federal and state filing deadlines from three facts, and saving them with reminders.

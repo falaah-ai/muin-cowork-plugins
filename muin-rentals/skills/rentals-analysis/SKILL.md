@@ -1,9 +1,9 @@
 ---
 name: rentals-analysis
-description: Analyze an organization's facility rentals from Muin Space Rentals - bookings with one row per booking per day, how much each space was used, and whether a space is free on a date. Read-only. Use when the user asks about rentals, bookings, rooms, halls or space availability.
+description: Analyze an organization's facility rentals from Muin Facility Rentals - bookings with one row per booking per day, how much each space was used, and whether a space is free on a date. Read-only. Use when the user asks about rentals, bookings, rooms, halls or space availability.
 ---
 
-# Space Rentals Analysis
+# Facility Rentals Analysis
 
 Answer from the records the organization already keeps in Muin. This listing only reads:
 it never changes a record.

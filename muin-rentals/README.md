@@ -1,4 +1,4 @@
-# Muin Space Rentals (Claude plugin)
+# Muin Facility Rentals (Claude plugin)
 
 Your bookings, spaces and open dates, from one question. Claude reads the facility bookings your organization takes in Muin, with one row per booking per day for your own slicing and charts.
 
@@ -12,7 +12,7 @@ Plans: <https://falaah.ai/pricing>.
 
 ## Connecting
 
-Install the plugin, then connect **Muin Space Rentals** from the plugin's Connectors tab. You
+Install the plugin, then connect **Muin Facility Rentals** from the plugin's Connectors tab. You
 sign in to Muin (or create an account) and approve read access.
 
 Connector URL: `https://muin-api.falaah.ai/api/v1/mcp/rentals`

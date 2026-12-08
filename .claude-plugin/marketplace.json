@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, plus Muin Grant Finder, a focused listing for grants.",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "plugins": [
     {
@@ -146,6 +146,28 @@
         "tickets",
         "knowledge-base",
         "customer-service"
+      ],
+      "author": {
+        "name": "Falaah AI",
+        "email": "developer@falaah.ai",
+        "url": "https://falaah.ai"
+      },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "muin-spend",
+      "source": "./muin-spend",
+      "description": "Vendor bills due, one bill's detail, purchase orders and quotes, the 2 CFR 200 rules for a purchase on a federal award, the Money Back Scan, purchase request drafts and invoice status. Starting a scan or a draft waits for your approval in Muin.",
+      "version": "0.3.0",
+      "category": "productivity",
+      "tags": [
+        "spend",
+        "accounts-payable",
+        "vendor-bills",
+        "procurement",
+        "2-cfr-200",
+        "federal-grants",
+        "money-back-scan"
       ],
       "author": {
         "name": "Falaah AI",

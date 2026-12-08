@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-rentals",
-  "displayName": "Muin Space Rentals",
-  "version": "0.1.0",
+  "displayName": "Muin Facility Rentals",
+  "version": "0.1.1",
   "description": "Your bookings, spaces and open dates, from one question. Claude reads your facility bookings one row per booking per day, how much each space was used, and whether a space is free on a date. It only reads.",
   "author": {
     "name": "Falaah AI",
