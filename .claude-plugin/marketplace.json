@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, Muin Spend, and focused plugins for grants, giving, education, compliance, forms, documents, help desk, events, volunteers, memberships and facility rentals.",
-    "version": "0.4.4"
+    "version": "0.4.5"
   },
   "plugins": [
     {
       "name": "muin",
       "source": "./muin",
       "description": "Run your non-profit's back office from Claude: fundraising, fund balances, donor stewardship, grants, IRS Form 990 readiness, and approval-gated donation recording, backed by Muin's system of record.",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "category": "nonprofit",
       "tags": [
         "nonprofit",
@@ -158,7 +158,7 @@
       "name": "muin-spend",
       "source": "./muin-spend",
       "description": "Vendor bills due, one bill's detail, purchase orders and quotes, the 2 CFR 200 rules for a purchase on a federal award, the Money Back Scan, purchase request drafts and invoice status. Starting a scan or a draft waits for your approval in Muin.",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "category": "productivity",
       "tags": [
         "spend",

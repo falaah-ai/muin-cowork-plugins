@@ -17,6 +17,30 @@ records.
 which waits in your Muin Inbox until you approve it there; a scan never pays or changes a
 bill. `purchase-request` saves a draft only after you approve it in your Muin Inbox, and you submit it in Muin. Paying, approving or posting a bill happens in Muin.
 
+## What this plugin's server can change
+
+This plugin uses the full Muin connector (https://muin-api.falaah.ai/api/v1/mcp). Most of its 115
+tools only read. 16 can change something, and **every one of them waits for a person to approve it
+in their Muin Inbox before anything happens**; calling a tool from Claude only creates that request.
+
+- **Publishes:** `forms_create_form` builds an online form and, once approved, publishes it with a
+  public link.
+- **Sends outside Muin:** `trade_screen_party` sends a company or organization name to the U.S.
+  Consolidated Screening List and other trade lists to check it.
+- **Runs automations that may send or publish:** `agents_run` starts one of the organization's
+  agents, and `workflows_transition` moves a workflow to its next step (for example approving a
+  pending task). What follows, including any email an agent or workflow sends, is what the
+  organization set that agent or workflow up to do.
+- **Records and changes data:** `person_create` (adds a person), `list_add_members` (adds people
+  to a list), `interaction_log` (logs a call, email or meeting), `nonprofit_record_contribution` and
+  `nonprofit_import_contributions` (record gifts already received), `nonprofit_track_grant`,
+  `compliance_save_calendar`, `compliance_mark_filed`, `support_ticket_update_status`,
+  `finance_draft_requisition` (drafts a purchase request), `finance_scan_run` (starts a Money Back
+  Scan) and `trade_classify` (saves a suggested trade classification).
+
+**Never:** no tool deletes records, pays, moves or refunds money, or changes who has access to
+anything. Recording a gift writes down a payment that already happened; it charges nothing.
+
 ## Connect
 
 This plugin uses the full Muin connector (`https://muin-api.falaah.ai/api/v1/mcp`). Sign in

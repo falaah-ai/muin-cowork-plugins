@@ -68,6 +68,32 @@ tools; the full tool inventory with its annotations is in the [marketplace READM
 
 ---
 
+## What this plugin's server can change
+
+This plugin uses the full Muin connector (https://muin-api.falaah.ai/api/v1/mcp). Most of its 115
+tools only read. 16 can change something, and **every one of them waits for a person to approve it
+in their Muin Inbox before anything happens**; calling a tool from Claude only creates that request.
+
+- **Publishes:** `forms_create_form` builds an online form and, once approved, publishes it with a
+  public link.
+- **Sends outside Muin:** `trade_screen_party` sends a company or organization name to the U.S.
+  Consolidated Screening List and other trade lists to check it.
+- **Runs automations that may send or publish:** `agents_run` starts one of the organization's
+  agents, and `workflows_transition` moves a workflow to its next step (for example approving a
+  pending task). What follows, including any email an agent or workflow sends, is what the
+  organization set that agent or workflow up to do.
+- **Records and changes data:** `person_create` (adds a person), `list_add_members` (adds people
+  to a list), `interaction_log` (logs a call, email or meeting), `nonprofit_record_contribution` and
+  `nonprofit_import_contributions` (record gifts already received), `nonprofit_track_grant`,
+  `compliance_save_calendar`, `compliance_mark_filed`, `support_ticket_update_status`,
+  `finance_draft_requisition` (drafts a purchase request), `finance_scan_run` (starts a Money Back
+  Scan) and `trade_classify` (saves a suggested trade classification).
+
+**Never:** no tool deletes records, pays, moves or refunds money, or changes who has access to
+anything. Recording a gift writes down a payment that already happened; it charges nothing.
+
+---
+
 ## Setup
 
 ### 1. Install the plugin
@@ -192,6 +218,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.3.5** (2026-12-17): "What this plugin's server can change": the 16 tools that publish, send or record, all behind Muin Inbox approval.
 - **0.3.4** (2026-12-17): smaller icon file (palette PNG).
 - **0.3.3** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.3.2** (2026-12-17): fuller description: the whole Muin workspace, for nonprofits and businesses.
