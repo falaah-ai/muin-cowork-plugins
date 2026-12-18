@@ -68,4 +68,5 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.2** (2026-12-17): fuller description: what Claude does, and what the product includes in Muin.
 - **0.1.0** (2026-10-27): first release.

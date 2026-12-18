@@ -6,15 +6,15 @@
     "email": "developer@falaah.ai"
   },
   "metadata": {
-    "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, plus Muin Grant Finder, a focused listing for grants.",
-    "version": "0.4.1"
+    "description": "Falaah's Muin platform as Claude Cowork / Claude Code plugins: the full Muin connector for your non-profit's system of record, Muin Spend, and focused plugins for grants, giving, education, compliance, forms, documents, help desk, events, volunteers, memberships and facility rentals.",
+    "version": "0.4.2"
   },
   "plugins": [
     {
       "name": "muin",
       "source": "./muin",
       "description": "Run your non-profit's back office from Claude: fundraising, fund balances, donor stewardship, grants, IRS Form 990 readiness, and approval-gated donation recording, backed by Muin's system of record.",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "category": "nonprofit",
       "tags": [
         "nonprofit",
@@ -36,7 +36,7 @@
       "name": "muin-grants",
       "source": "./muin-grants",
       "description": "Grants that fit your nonprofit, found from your EIN. Nothing to set up first: search federal, state and foundation programs; find who funds your cause in your area and look up any funder; check whether a program is open; see your Form 990 numbers, track record and peers; pull need statistics for a proposal; and keep the grants you pick in your Muin grant pipeline. Saving a grant always waits for your approval in Muin.",
-      "version": "0.1.2",
+      "version": "0.2.1",
       "category": "nonprofit",
       "tags": [
         "grants",
@@ -57,7 +57,7 @@
       "name": "muin-compliance",
       "source": "./muin-compliance",
       "description": "Every filing and renewal deadline, from 3 facts. Federal and state filing dates from your legal form, state and fiscal year end; saving the calendar always waits for your approval in Muin.",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "category": "productivity",
       "tags": [
         "compliance",
@@ -78,7 +78,7 @@
       "name": "muin-forms",
       "source": "./muin-forms",
       "description": "Describe the form, get a live link. Claude builds the form, publishes it once you approve it in Muin, and reads the responses back.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "category": "productivity",
       "tags": [
         "forms",
@@ -118,7 +118,7 @@
       "name": "muin-documents",
       "source": "./muin-documents",
       "description": "Ask about any invoice, receipt or W-9 Muin has read. Claude finds your captured documents, reads the fields Muin pulled from each, and checks each vendor's compliance status. Read-only.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "productivity",
       "tags": [
         "documents",
@@ -138,7 +138,7 @@
       "name": "muin-support",
       "source": "./muin-support",
       "description": "Your help desk tickets and answers, from one question. Claude searches your tickets, reads one ticket, shows the help desk dashboard and searches your help articles; a ticket status change waits for your approval in Muin.",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "category": "productivity",
       "tags": [
         "help-desk",
@@ -158,7 +158,7 @@
       "name": "muin-spend",
       "source": "./muin-spend",
       "description": "Vendor bills due, one bill's detail, purchase orders and quotes, the 2 CFR 200 rules for a purchase on a federal award, the Money Back Scan, purchase request drafts and invoice status. Starting a scan or a draft waits for your approval in Muin.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "productivity",
       "tags": [
         "spend",
@@ -180,7 +180,7 @@
       "name": "muin-education",
       "source": "./muin-education",
       "description": "Attendance, enrollment and tuition, ready for analysis. Claude reads your school's attendance by student, class, teacher or day, with the daily records behind it, plus teacher hours, enrollment and tuition. Read-only.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "tags": [
         "education",
@@ -200,7 +200,7 @@
       "name": "muin-events",
       "source": "./muin-events",
       "description": "Events, sign-ups, check-ins and totals, ready for analysis. Claude reads your events, registrations, check-in records and each event's attendance, ticket and fundraising totals. Read-only.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "tags": [
         "events",
@@ -220,7 +220,7 @@
       "name": "muin-memberships",
       "source": "./muin-memberships",
       "description": "Members, renewals and lapsed members, from one question. Claude reads your member roster, renewals due, lapsed members and a summary by status and tier. Read-only.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "tags": [
         "memberships",
@@ -240,7 +240,7 @@
       "name": "muin-volunteers",
       "source": "./muin-volunteers",
       "description": "Volunteer hours, shifts and compliance, ready for analysis. Claude reads your volunteer roster, hours by shift or day, waiver and background-check status and volunteering analytics. Read-only.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "tags": [
         "volunteers",
@@ -260,7 +260,7 @@
       "name": "muin-rentals",
       "source": "./muin-rentals",
       "description": "Your bookings, spaces and open dates, from one question. Claude reads your facility bookings by day, how much each space was used, and whether a space is free on a date. Read-only.",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "category": "productivity",
       "tags": [
         "rentals",

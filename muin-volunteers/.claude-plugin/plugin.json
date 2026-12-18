@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-volunteers",
   "displayName": "Muin Volunteers",
-  "version": "0.1.0",
-  "description": "Volunteer hours, shifts and compliance, ready for analysis. Claude reads your volunteer roster and their approved hours, the hours detail by shift or day, waiver and background-check status, who is due a background check, and your volunteering analytics. It only reads.",
+  "version": "0.1.1",
+  "description": "Volunteer hours, shifts and compliance, ready for analysis. Claude reads your volunteer roster with approved and lifetime hours, events attended and last active date; the hours behind them, one row per volunteer per shift or day; waiver and background-check status and who has crossed your hours threshold for a check; and hours by program, new and returning volunteers and shift fill rates over time. Muin is where you recruit volunteers, run programs and log hours. It only reads, and shows compliance statuses and dates, never document contents.",
   "author": {
     "name": "Falaah AI",
     "email": "developer@falaah.ai",

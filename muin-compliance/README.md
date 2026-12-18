@@ -39,9 +39,9 @@ The server registers **4 tools. Two of them need write access and every other on
 | Tool | Title | `readOnlyHint` | `destructiveHint` |
 |---|---|---|---|
 | `compliance_list_deadlines` | List Filing Deadlines | true | false |
-| **`compliance_mark_filed`** | Mark Filing Filed | **false** | false |
+| **`compliance_mark_filed`** | Mark Filing Filed | **false** | **true** |
 | `compliance_preview_deadlines` | Preview Filing Deadlines | true | false |
-| **`compliance_save_calendar`** | Save Compliance Tracker | **false** | false |
+| **`compliance_save_calendar`** | Save Compliance Tracker | **false** | **true** |
 
 Each of them is gated twice: the connection must carry write access, and a
 tool that changes a record never runs on the call: it returns a preview and waits
@@ -62,4 +62,5 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.3** (2026-12-17): idempotent flags of compliance_mark_filed and compliance_save_calendar corrected in the tool table.
 - **0.1.0** (2026-10-17): first release.

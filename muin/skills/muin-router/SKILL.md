@@ -1,6 +1,6 @@
 ---
 name: muin-router
-description: Plain-English front door to a non-profit's Muin back office. Use when the user asks about their non-profit's fundraising, funds, donors, grants, 990, contributions, or "what should I look at" — and you need to choose the single best Muin skill or tool. Recommends one action, says why in one sentence, confirms before any write, and names anything Muin can't reach.
+description: Plain-English front door to an organization's Muin back office (nonprofit or business). Use when the user asks about their organization's fundraising, funds, donors, grants, 990, contributions, or "what should I look at" — and you need to choose the single best Muin skill or tool. Recommends one action, says why in one sentence, confirms before any write, and names anything Muin can't reach.
 ---
 
 # Muin Router (non-profit)

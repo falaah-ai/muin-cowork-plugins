@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-events",
   "displayName": "Muin Events",
-  "version": "0.1.0",
-  "description": "Events, sign-ups, check-ins and totals, ready for analysis. Claude reads your organization's events, each event's registrations, the check-in records behind them and each event's attendance, ticket and fundraising totals. It only reads.",
+  "version": "0.1.1",
+  "description": "Events, sign-ups, check-ins and totals, ready for analysis. Claude reads every event you run in Muin with its capacity, registrations and attendance, each event's RSVPs, tickets and volunteer sign-ups with payment status, who checked in and when, and each event's ticket sales by type and money raised, ready for your own slicing and charts. In Muin itself you build event pages, sell tickets, run series and check people in. This listing only reads.",
   "author": {
     "name": "Falaah AI",
     "email": "developer@falaah.ai",

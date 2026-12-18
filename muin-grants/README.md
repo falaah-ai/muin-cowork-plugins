@@ -54,7 +54,7 @@ The server registers **12 tools. Two of them need write access and every other o
 | `grants_lookup_track_record` | Look Up Funding Track Record | true | false |
 | `grants_read_program_page` | Read Program Page | true | false |
 | `grants_search_grant_opportunities` | Search Grant Opportunities | true | false |
-| **`grants_suggest_org_profile`** | Suggest Organization Profile | **false** | false |
+| **`grants_suggest_org_profile`** | Suggest Organization Profile | true | false |
 | `nonprofit_list_grants` | List Grants | true | false |
 | **`nonprofit_track_grant`** | Track Grant | **false** | false |
 
@@ -77,4 +77,5 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.2.1** (2026-12-17): read-only flag of grants_suggest_org_profile corrected in the tool table.
 - **0.1.0** (2026-10-16): first release.
