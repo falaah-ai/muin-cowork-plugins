@@ -14,12 +14,9 @@ time someone uses the plugin.
    result means the connection, its permissions, and tenant routing all work.
    - On an auth/permission error, say which connection they are on before
      proposing a fix.
-     **OAuth (the default):** the approval was revoked or has expired, or the
-     signed-in person's Muin role does not carry the capability. They re-approve
-     the connection, or an owner or admin widens their role, both from
-     **Settings > Integrations > Connect to Claude**. There is no key involved.
-     **API key** (Claude Code, CI, a headless box): the `MUIN_API_KEY` is
-     missing, expired, or revoked, so mint a fresh key on the same page.
+     The approval was removed or has expired, or the signed-in person's Muin
+     role does not carry the capability. They connect again from the plugin's
+     Connectors tab, or an owner or admin widens their role in Muin.
 2. **Report what you can see.** Confirm the org is connected and summarize the
    live numbers (total raised, donor count, active campaigns) as proof.
    **A brand-new org (no gifts, no funds) starts with grants instead**, because
@@ -60,18 +57,15 @@ time someone uses the plugin.
 
 ## Gotchas
 
-- **Whether Claude may write.** On OAuth this is decided by the signed-in
-  person's own Muin role, so there is nothing to configure in the plugin; every
-  other skill runs either way. On an API key it is decided by the key's scope,
-  so recording gifts needs a read+write key. Don't push write access on an org
-  that only wants visibility.
+- **Whether Claude may write.** This is decided by the signed-in person's own
+  Muin role, so there is nothing to configure in the plugin; every other skill
+  runs either way. Don't push write access on an org that only wants
+  visibility.
 - **Empty org is normal.** A brand-new Muin tenant returns zero campaigns,
   funds or gifts. That is a clean state, not an error: say "nothing recorded
   yet" and follow the tool's `setup_hint` (step 4) for the next step in Muin.
-- **No secrets in chat.** On OAuth there is no secret to hand over at all: the
-  browser approval *is* the connection, so never ask for one. If they connected
-  with an API key instead, never ask them to paste it into the conversation
-  either; it belongs in the `MUIN_API_KEY` environment variable.
+- **No secrets in chat.** There is nothing to hand over: the browser approval
+  *is* the connection, so never ask for a password or key.
 
 ## Tunable thresholds
 

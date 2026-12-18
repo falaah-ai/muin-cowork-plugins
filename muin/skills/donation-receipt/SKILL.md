@@ -28,16 +28,9 @@ does **not** send anything and does **not** persist a receipt.
 1. **You must get explicit user approval first.** Restate donor, amount, date,
    fund, and payment method, and wait for a clear "yes" before calling it.
 2. **The connection must be allowed to write.** Muin refuses the call
-   server-side otherwise, and what fixes it depends on the connection:
-   - **OAuth (the default):** the refusal is about the signed-in person, not
-     about a credential. An owner or admin adds the capability to their Muin
-     role, or they re-approve the connection from
-     **Settings > Integrations > Connect to Claude**. There is no key to mint.
-   - **API key** (Claude Code, CI, a headless box): the key must carry the
-     `write` scope. Tell the user to mint a read+write key on Muin's Connect
-     page.
-
-   Do not retry around the refusal in either case.
+   server-side otherwise. The refusal is about the signed-in person: an owner
+   or admin adds the capability to their Muin role, or they connect again from
+   the plugin's Connectors tab. Do not retry around the refusal.
 
 Required args: `donor_person_id`, `amount` (> 0), `contribution_date`
 (YYYY-MM-DD). Optional: `fund_id`, `contribution_type` (default `donation`),

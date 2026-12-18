@@ -71,19 +71,10 @@ Any non-profit operations question where the right Muin capability isn't obvious
 Before invoking `nonprofit_record_contribution` (or proposing any change to Muin
 data), restate the exact action and amounts and ask the user to confirm.
 
-If Muin refuses the write server-side, the fix depends on how this connection
-was made, and the two are not interchangeable:
-
-- **Connected over OAuth (the default).** There is nothing to mint. The refusal
-  is about the signed-in person, so either an owner or admin adds the capability
-  to their Muin role, or they re-approve the connection from
-  **Settings > Integrations > Connect to Claude**. Never tell someone on OAuth
-  to create an API key: they do not have one and do not need one.
-- **Connected with an API key** (Claude Code, CI, a headless box). A read-only
-  key cannot write. Tell the user to mint a read+write key on Muin's Connect
-  page.
-
-Either way, do not retry around the refusal.
+If Muin refuses the write server-side, the refusal is about the signed-in
+person: an owner or admin adds the capability to their Muin role, or they
+connect again from the plugin's Connectors tab. There is nothing to mint or
+paste. Do not retry around the refusal.
 
 ## Output template
 

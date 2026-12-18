@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin",
   "displayName": "Muin",
-  "version": "0.3.6",
-  "description": "Your whole Muin workspace, from one conversation. Claude reads and works across fundraising and donors, grants, education, events, volunteers, memberships, forms, documents, help desk, compliance, finance and AP, HR, trade, people, and workflows and agents, for nonprofits and businesses. Any change Claude proposes (a record, a draft, a run) waits for a person to approve it in the Muin Inbox; Claude never moves money. Muin keeps the authoritative record.",
+  "version": "0.3.7",
+  "description": "Your whole Muin workspace, from one conversation. Claude reads and works across fundraising and donors, grants, education, events, volunteers, memberships, forms, documents, help desk, compliance, finance and AP, HR, trade, people, and workflows and automations, for nonprofits and businesses. Any change Claude proposes (a record, a draft, a run) waits for a person to approve it in the Muin Inbox; Claude never moves money. Muin keeps the authoritative record.",
   "author": {
     "name": "Falaah AI",
     "email": "developer@falaah.ai",

@@ -37,9 +37,9 @@ in their Muin Inbox before anything happens**; calling a tool from Claude only c
 - **Sends outside Muin:** `trade_screen_party` sends a company or organization name to the U.S.
   Consolidated Screening List and other trade lists to check it.
 - **Runs automations that may send or publish:** `agents_run` starts one of the organization's
-  agents, and `workflows_transition` moves a workflow to its next step (for example approving a
-  pending task). What follows, including any email an agent or workflow sends, is what the
-  organization set that agent or workflow up to do.
+  automations, and `workflows_transition` moves a workflow to its next step (for example
+  approving a pending task). What follows, including any email an automation or workflow sends,
+  is what the organization set that automation or workflow up to do.
 - **Records and changes data:** `person_create` (adds a person), `list_add_members` (adds people
   to a list), `interaction_log` (logs a call, email or meeting), `nonprofit_record_contribution` and
   `nonprofit_import_contributions` (record gifts already received), `nonprofit_track_grant`,
