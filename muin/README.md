@@ -68,6 +68,15 @@ tools; the full tool inventory with its annotations is in the [marketplace READM
 
 ---
 
+## Children's data
+
+Schools and organizations use Muin to keep their own records about children: students,
+attendance, enrollment and the families who pay tuition. That data belongs to the school or
+organization. Claude reads it only when one of its signed-in staff members asks, and only what that
+person's Muin role already lets them see. Only that organization's staff can see it, within their
+roles; Falaah AI does not share it with anyone else. It is used only to answer that staff member's
+request, never for advertising, never to build profiles of children, and never to train AI models.
+
 ## What this plugin's server can change
 
 This plugin uses the full Muin connector (https://muin-api.falaah.ai/api/v1/mcp). Most of its 115
@@ -218,6 +227,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.3.6** (2026-12-17): "Children's data": what it is used for and who can see it.
 - **0.3.5** (2026-12-17): "What this plugin's server can change": the 16 tools that publish, send or record, all behind Muin Inbox approval.
 - **0.3.4** (2026-12-17): smaller icon file (palette PNG).
 - **0.3.3** (2026-12-17): directory icon and privacy policy link in the manifest.

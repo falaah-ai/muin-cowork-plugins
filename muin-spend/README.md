@@ -17,6 +17,15 @@ records.
 which waits in your Muin Inbox until you approve it there; a scan never pays or changes a
 bill. `purchase-request` saves a draft only after you approve it in your Muin Inbox, and you submit it in Muin. Paying, approving or posting a bill happens in Muin.
 
+## Children's data
+
+Schools and organizations use Muin to keep their own records about children: students,
+attendance, enrollment and the families who pay tuition. That data belongs to the school or
+organization. Claude reads it only when one of its signed-in staff members asks, and only what that
+person's Muin role already lets them see. Only that organization's staff can see it, within their
+roles; Falaah AI does not share it with anyone else. It is used only to answer that staff member's
+request, never for advertising, never to build profiles of children, and never to train AI models.
+
 ## What this plugin's server can change
 
 This plugin uses the full Muin connector (https://muin-api.falaah.ai/api/v1/mcp). Most of its 115

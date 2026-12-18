@@ -18,6 +18,15 @@ in Muin itself, on the register, the kiosk or the Muin Go app.
 
 Education is free for up to 75 enrolled children. Plans: <https://falaah.ai/pricing>.
 
+## Children's data
+
+This plugin is for school staff, and it reads the school's own records about children: students,
+attendance, enrollment and the families who pay tuition. That data belongs to the school. Claude
+reads it only when a signed-in staff member asks, and only what that person's Muin role already
+lets them see. Only the school's staff can see it, within their roles; Falaah AI does not share it
+with anyone else. It is used only to answer that staff member's request, never for advertising,
+never to build profiles of children, and never to train AI models.
+
 ## Connecting
 
 Install the plugin, then connect **Muin Education** from the plugin's Connectors tab. You
@@ -69,6 +78,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.4** (2026-12-17): "Children's data": what it is used for and who can see it.
 - **0.1.3** (2026-12-17): smaller icon file (palette PNG).
 - **0.1.2** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.1.1** (2026-12-17): teacher attendance described as class and program totals, no individual named.

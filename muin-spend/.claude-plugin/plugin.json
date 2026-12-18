@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-spend",
   "displayName": "Muin Spend",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Ask Claude about what your organization owes and what a purchase needs: vendor bills due, one bill's detail, open purchase orders and quotes, the 2 CFR 200 procurement rules for a purchase charged to a federal award, the Money Back Scan for duplicate or overpaid bills, a purchase request drafted for you, and where a vendor invoice stands on its way to an approved bill. Starting a scan or a draft waits for your approval in Muin; nothing is paid.",
   "author": {
     "name": "Falaah AI",
