@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-giving",
   "displayName": "Muin Online Giving",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Your gifts, campaign totals and receipts, from one question. Claude reads your gifts and campaign progress, drafts tax receipt wording, and records or imports gifts once you approve them in Muin.",
   "author": {
     "name": "Falaah AI",

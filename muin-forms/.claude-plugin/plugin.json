@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-forms",
   "displayName": "Muin Online Forms",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Describe the form, get a live link. Describe what you need to collect and Claude builds the form: RSVPs, sign-ups, registrations, surveys and request forms. It is published with a public link once you approve it in Muin. Claude then reads the responses back and counts them for you: headcounts, yes answers, slots left and money collected. In Muin the same forms take payments, sell event tickets and check people in at the door; payments are set up and collected in Muin, never by Claude.",
   "author": {
     "name": "Falaah AI",

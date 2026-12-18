@@ -77,6 +77,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.2.3** (2026-12-17): smaller icon file (palette PNG).
 - **0.2.2** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.2.1** (2026-12-17): read-only flag of grants_suggest_org_profile corrected in the tool table.
 - **0.1.0** (2026-10-16): first release.

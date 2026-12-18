@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-documents",
   "displayName": "Muin AI Document Capture",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Ask about any invoice, receipt or W-9 Muin has read. Send Muin an invoice, receipt, W-9 or insurance certificate and it is read, checked, filed and tracked, and exported to your books. Claude finds any of those documents, reads back the vendor, dates, amounts and other fields Muin pulled from each, and tells you which W-9s and insurance certificates are expiring and each vendor's compliance status and risk score. It only reads.",
   "author": {
     "name": "Falaah AI",

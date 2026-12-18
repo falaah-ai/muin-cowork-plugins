@@ -64,6 +64,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.6** (2026-12-17): smaller icon file (palette PNG).
 - **0.1.5** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.1.4** (2026-12-17): fuller description: what Claude does, and what the product includes in Muin.
 - **0.1.3** (2026-11-24): closing, reopening and archiving a form are described (done in Muin).
