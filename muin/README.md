@@ -192,6 +192,7 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.3.3** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.3.2** (2026-12-17): fuller description: the whole Muin workspace, for nonprofits and businesses.
 - **0.2.0** - OAuth is the default connect path; `.mcp.json` ships with no
   `Authorization` header and the API-key form is documented as the Claude Code

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "muin-memberships",
   "displayName": "Muin Memberships",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Members, renewals and lapsed members, from one question. Claude reads your member roster with each member's tier, status, start and expiry dates, auto-renew and payment status; lists who renews in the next days you name and who lapsed, is in a grace period, cancelled or was suspended; and sums members by status and tier with each tier's dues. Ask who to call this week before a membership lapses. It only reads.",
   "author": {
     "name": "Falaah AI",
@@ -10,6 +10,8 @@
     "url": "https://falaah.ai"
   },
   "homepage": "https://falaah.ai",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://falaah.ai/legal/privacy/",
   "license": "Apache-2.0",
   "keywords": [
     "memberships",

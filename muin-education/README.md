@@ -69,5 +69,6 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.2** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.1.1** (2026-12-17): teacher attendance described as class and program totals, no individual named.
 - **0.1.0** (2026-12-03): first release.

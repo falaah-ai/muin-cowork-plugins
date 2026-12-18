@@ -62,5 +62,6 @@ Privacy policy: <https://falaah.ai/legal/privacy/>
 
 ## Changelog
 
+- **0.1.4** (2026-12-17): directory icon and privacy policy link in the manifest.
 - **0.1.3** (2026-12-17): idempotent flags of compliance_mark_filed and compliance_save_calendar corrected in the tool table.
 - **0.1.0** (2026-10-17): first release.
